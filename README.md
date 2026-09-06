@@ -1,6 +1,7 @@
 ## Hi, I am Rahul Singh 👋
 ### B.Tech Electrical Engineering @ Delhi Technological University (DTU)
 I'm passionate about building high-performance software, solving algorithmic problems, and exploring quantitative finance.
+
 Mail : [zenithsoulx.dev@gmail.com](mailto:zenithsoulx.dev@gmail.com)
 
 ### Currently Working on :
