@@ -6,7 +6,7 @@ Mail : [zenithsoulx.dev@gmail.com](mailto:zenithsoulx.dev@gmail.com)
 
 ### Currently Working on :
 1. Low-Latency Limit Order Book Engine (C++20)
-2. Improving Problem-Solving skills through programming (Codeforces : https://codeforces.com/profile/Rahul_1729)
+2. Improving Problem-Solving skills through programming
 3. Learning Systems Programming, concurrency, and software architecture
 
 ### Area of Interests :
